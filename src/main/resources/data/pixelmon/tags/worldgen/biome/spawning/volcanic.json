@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "tfc:volcanic_mountains", "required": false },
+    { "id": "tfc:volcanic_oceanic_mountains", "required": false },
+    { "id": "tfc:volcanic_mountain_lake", "required": false },
+    { "id": "tfc:volcanic_oceanic_mountain_lake", "required": false }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "tfc:old_mountains", "required": false },
+    { "id": "tfc:mountains", "required": false },
+    { "id": "tfc:highlands", "required": false }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "tfc:lowlands", "required": false },
+    { "id": "tfc:salt_marsh", "required": false },
+    { "id": "tfc:tidal_flats", "required": false },
+    { "id": "tfc:plains", "required": false }
+  ]
+}

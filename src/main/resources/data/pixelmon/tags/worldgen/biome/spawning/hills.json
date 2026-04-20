@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "tfc:highlands", "required": false },
+    { "id": "tfc:hills", "required": false },
+    { "id": "tfc:plateau", "required": false },
+    { "id": "tfc:plateau_lake", "required": false }
+  ]
+}

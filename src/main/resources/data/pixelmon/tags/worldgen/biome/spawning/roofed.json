@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "tfc:lowlands", "required": false },
+    { "id": "tfc:highlands", "required": false }
+  ]
+}

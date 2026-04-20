@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "tfc:lake", "required": false },
+    { "id": "tfc:river", "required": false },
+    { "id": "tfc:mountain_lake", "required": false },
+    { "id": "tfc:old_mountain_lake", "required": false },
+    { "id": "tfc:oceanic_mountain_lake", "required": false },
+    { "id": "tfc:volcanic_mountain_lake", "required": false },
+    { "id": "tfc:plateau_lake", "required": false }
+  ]
+}

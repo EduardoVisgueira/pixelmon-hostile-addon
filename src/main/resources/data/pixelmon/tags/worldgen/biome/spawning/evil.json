@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "tfc:badlands", "required": false },
+    { "id": "tfc:inverted_badlands", "required": false },
+    { "id": "tfc:canyons", "required": false }
+  ]
+}

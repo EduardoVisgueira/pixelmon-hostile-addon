@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "tfc:salt_marsh", "required": false },
+    { "id": "tfc:tidal_flats", "required": false }
+  ]
+}
